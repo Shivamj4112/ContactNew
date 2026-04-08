@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="13dp">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:id="@+id/relMessageFirst"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="10dp">
+
+                    <ImageView
+                        android:id="@+id/imgFirstMessage"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_centerVertical="true"
+                        android:padding="3dp"
+                        android:src="@drawable/check_selector" />
+
+                    <TextView
+                        android:id="@+id/textQuickMessageText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="13dp"
+                        android:layout_toStartOf="@+id/imgFirstSend"
+                        android:layout_toEndOf="@+id/imgFirstMessage"
+                        android:fontFamily="@font/albert_sans_regular"
+                        android:includeFontPadding="false"
+                        android:text="@string/quick_message_1"
+                        android:textColor="@color/primaryText"
+                        android:textSize="15sp" />
+
+                    <ImageView
+                        android:id="@+id/imgFirstSend"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/ico_end_send"
+                        android:visibility="invisible" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relMessageSecond"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/relMessageFirst"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="10dp">
+
+                    <ImageView
+                        android:id="@+id/imgSecondMessage"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_centerVertical="true"
+                        android:padding="3dp"
+                        android:src="@drawable/check_selector" />
+
+                    <TextView
+                        android:id="@+id/textQuickMessageTextSecond"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="13dp"
+                        android:layout_toStartOf="@+id/imgSecondSend"
+                        android:layout_toEndOf="@+id/imgSecondMessage"
+                        android:fontFamily="@font/albert_sans_regular"
+                        android:includeFontPadding="false"
+                        android:text="@string/quick_message_2"
+                        android:textColor="@color/primaryText"
+                        android:textSize="15sp" />
+
+                    <ImageView
+                        android:id="@+id/imgSecondSend"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/ico_end_send"
+                        android:visibility="invisible" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relMessageThird"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/relMessageSecond"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="10dp">
+
+                    <ImageView
+                        android:id="@+id/imgThirdMessage"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_centerVertical="true"
+                        android:padding="3dp"
+                        android:src="@drawable/check_selector" />
+
+                    <TextView
+                        android:id="@+id/textQuickMessageTextThird"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="13dp"
+                        android:layout_toStartOf="@+id/imgThirdSend"
+                        android:layout_toEndOf="@+id/imgThirdMessage"
+                        android:fontFamily="@font/albert_sans_regular"
+                        android:includeFontPadding="false"
+                        android:text="@string/quick_message_3"
+                        android:textColor="@color/primaryText"
+                        android:textSize="15sp" />
+
+
+                    <ImageView
+                        android:id="@+id/imgThirdSend"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/ico_end_send"
+                        android:visibility="invisible" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/relMessageAdd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/relMessageThird"
+                    android:layout_marginHorizontal="10dp"
+                    android:layout_marginTop="5dp"
+                    android:background="@drawable/bg_contact_round"
+                    android:backgroundTint="@color/mainBackground"
+                    android:paddingHorizontal="13dp"
+                    android:paddingVertical="5dp">
+
+                    <ImageView
+                        android:id="@+id/imgAddMessage"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/ico_end_write" />
+
+                    <EditText
+                        android:id="@+id/textMessageAdd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginHorizontal="10dp"
+                        android:layout_toStartOf="@+id/imgCustomSend"
+                        android:layout_toEndOf="@+id/imgAddMessage"
+                        android:background="@color/transparent"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:fontFamily="@font/albert_sans_regular"
+                        android:hint="@string/enter_msg"
+                        android:includeFontPadding="false"
+                        android:maxLines="1"
+                        android:padding="@dimen/_7sdp"
+                        android:singleLine="true"
+                        android:textColor="@color/primaryText"
+                        android:textColorHint="@color/sub_sec_color"
+                        android:textDirection="locale"
+                        android:textSize="15sp" />
+
+                    <ImageView
+                        android:id="@+id/imgCustomSend"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:src="@drawable/ico_end_send"
+                        android:visibility="invisible" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</RelativeLayout>

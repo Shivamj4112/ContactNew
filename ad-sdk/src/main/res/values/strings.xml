@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ad-sdk</string>
+    <string name="loading_ads">Loading Ads…</string>
+    <string name="app_content">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</string>
+    <string name="default_notification_channel_id" translatable="false">fcm_default_channel</string>
+    <string name="permission_snack_action">Settings</string>
+    <string name="permission_snack_message">All those permissions are needed for working all functionality</string>
+    <string name="please_click_back_again_to_exit">Please click BACK again to exit</string>
+</resources>

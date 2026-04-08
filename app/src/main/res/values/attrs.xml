@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="IndexFastScrollRecyclerView">
+        <attr name="setIndexTextSize" format="integer" />
+        <attr name="setIndexbarWidth" format="float" />
+        <attr name="setIndexbarMargin" format="float" />
+        <attr name="setPreviewPadding" format="integer" />
+        <attr name="setPreviewTextSize" format="integer" />
+        <attr name="setPreviewColor" format="color" />
+        <attr name="setPreviewTextColor" format="color" />
+        <attr name="setPreviewTransparentValue" format="float" />
+        <attr name="setIndexBarCornerRadius" format="integer" />
+        <attr name="setIndexBarTransparentValue" format="float" />
+        <attr name="setIndexBarColor" format="string" />
+        <attr name="setIndexBarTextColor" format="string" />
+        <attr name="setIndexBarHighlightTextColor" format="string" />
+        <attr name="setIndexBarColorRes" format="color" />
+        <attr name="setIndexBarTextColorRes" format="color" />
+        <attr name="setIndexBarHighlightTextColorRes" format="color" />
+        <attr name="setIndexBarStrokeWidth" format="integer" />
+        <attr name="setIndexBarStrokeColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="SwipeableRecyclerView">
+        <attr name="leftBgColor" format="color" />
+        <attr name="leftImage" format="reference" />
+        <attr name="leftText" format="string" />
+        <attr name="rightBgColor" format="color" />
+        <attr name="rightImage" format="reference" />
+        <attr name="rightText" format="string" />
+        <attr name="textColor" format="color" />
+        <attr name="textSize" format="dimension" />
+        <attr name="cornerRadius" format="dimension" />
+        <attr name="leftCornerRadius" format="dimension" />
+        <attr name="rightCornerRadius" format="dimension" />
+        <attr name="supportRTL" format="boolean" />
+        <attr name="forceRTL" format="boolean" />
+    </declare-styleable>
+
+    <attr name="colorControlNormal" format="color" />
+    <attr name="colorControlActivated" format="color" />
+
+    <declare-styleable name="WheelPicker">
+        <attr name="fadingEdgeEnabled" format="boolean" />
+        <attr name="max" format="integer" />
+        <attr name="min" format="integer" />
+        <attr name="selectedTextColor" format="color" />
+        <attr name="selectedTextScale" format="float" />
+        <attr name="textColor2" format="color" />
+        <attr name="textSize1" format="dimension" />
+        <attr name="typeface" format="enum">
+            <enum name="normal" value="0" />
+            <enum name="sans" value="1" />
+            <enum name="serif" value="2" />
+            <enum name="monospace" value="3" />
+        </attr>
+        <attr name="wheelItemCount" format="integer" />
+        <attr name="wrapSelectorWheel" format="boolean" />
+        <attr name="minValidIndex" format="integer" />
+        <attr name="maxValidIndex" format="integer" />
+        <attr name="align">
+            <enum name="LEFT" value="0" />
+            <enum name="CENTER" value="1" />
+            <enum name="RIGHT" value="2" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="SwipeButtonView">
+        <attr name="buttonSize1" format="dimension" />
+        <attr name="swipeThreshold" format="dimension" />
+        <attr name="buttonImage" format="reference" />
+        <attr name="radarWaveColor" format="color" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clListAndFabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvNoReminderText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/albert_sans_medium"
+            android:gravity="center"
+            android:text="@string/no_reminders"
+            android:textColor="@color/primaryText"
+            android:textSize="16sp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rcvReminders"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ImageView
+            android:id="@+id/ivSetReminderFAB"
+            android:layout_width="@dimen/_55sdp"
+            android:layout_height="@dimen/_55sdp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginBottom="15dp"
+            android:adjustViewBounds="true"
+            android:backgroundTint="@color/green"
+            android:src="@drawable/ic_add"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clSetAndSaveReminderLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clSendCustomMessagesLayout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/clSearchViewLayout"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="15dp"
+                android:background="@drawable/bg_contact_round"
+                android:backgroundTint="@color/mainBackground"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/ivSendMessageIconFifth"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/ivPenIcon"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:layout_marginStart="12dp"
+                    android:adjustViewBounds="true"
+                    android:src="@drawable/ico_end_write"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <EditText
+                    android:id="@+id/etCustomMessage"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@null"
+                    android:fontFamily="@font/font_medium"
+                    android:hint="@string/remind_me_about"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:singleLine="true"
+                    android:textColor="@color/primaryText"
+                    android:textColorHint="@color/sub_sec_color"
+                    android:textDirection="locale"
+                    android:textSize="16sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/ivPenIcon"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <ImageView
+                android:id="@+id/ivSendMessageIconFifth"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="5dp"
+                android:adjustViewBounds="true"
+                android:src="@drawable/ico_end_send"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/clSearchViewLayout"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@+id/llSpinnerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/clSendCustomMessagesLayout">
+
+            <com.contacts.book.phonedialer.calllog.phonecall.contactsdialer.dialpad.callend.reminderViews.WheelPicker
+                android:id="@+id/date_picker"
+                android:layout_width="100dp"
+                android:layout_height="80dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1"
+                app:align="CENTER"
+                app:selectedTextColor="@color/primaryText"
+                app:textColor2="@color/sub_sec_color"
+                app:textSize1="14sp"
+                app:wheelItemCount="3"
+                app:wrapSelectorWheel="true" />
+
+            <com.contacts.book.phonedialer.calllog.phonecall.contactsdialer.dialpad.callend.reminderViews.WheelPicker
+                android:id="@+id/hour_picker"
+                android:layout_width="70dp"
+                android:layout_height="80dp"
+                android:layout_weight="1"
+                app:align="CENTER"
+                app:max="23"
+                app:min="0"
+                app:selectedTextColor="@color/primaryText"
+                app:textColor2="@color/sub_sec_color"
+                app:textSize1="14sp"
+                app:wheelItemCount="3"
+                app:wrapSelectorWheel="true" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="8dp"
+                android:layout_marginTop="-6dp"
+                android:fontFamily="@font/albert_sans_medium"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:padding="0dp"
+                android:text=":"
+                android:textColor="@color/primaryText"
+                android:textSize="25sp"
+                android:visibility="visible" />
+
+            <com.contacts.book.phonedialer.calllog.phonecall.contactsdialer.dialpad.callend.reminderViews.WheelPicker
+                android:id="@+id/minutes_picker"
+                android:layout_width="70dp"
+                android:layout_height="80dp"
+                android:layout_marginEnd="15dp"
+                android:layout_weight="1"
+                app:align="CENTER"
+                app:max="59"
+                app:min="0"
+                app:selectedTextColor="@color/primaryText"
+                app:textColor2="@color/sub_sec_color"
+                app:textSize1="14sp"
+                app:wheelItemCount="3"
+                app:wrapSelectorWheel="true" />
+
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/llSpinnerLayout">
+
+            <TextView
+                android:id="@+id/tvCancelReminderTextBtn"
+                android:layout_width="120dp"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_contact_round"
+                android:backgroundTint="@color/mainBackground"
+                android:fontFamily="@font/albert_sans_medium"
+                android:gravity="center"
+                android:text="@string/cancel"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/primaryText"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tvSaveReminderTextBtn"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvSaveReminderTextBtn"
+                android:layout_width="120dp"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_contact_round"
+                android:backgroundTint="@color/green"
+                android:fontFamily="@font/albert_sans_medium"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:gravity="center"
+                android:text="@string/done"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/tvCancelReminderTextBtn"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

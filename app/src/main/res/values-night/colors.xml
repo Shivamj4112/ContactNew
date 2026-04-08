@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#15A831</color>
+    <color name="primaryText">#FFFFFF</color>
+    <color name="sub_sec_color">#A3A5AC</color>
+    <color name="mainBackground">#191C23</color>
+    <color name="unselectedColor">#BEBEBE</color>
+    <color name="settingSubColor">#A3A5AC</color>
+    <color name="container_back">#EFEFEF</color>
+    <color name="dialogBg">#23252D</color>
+    <color name="simple_back">#181B22</color>
+    <color name="person_back">#23252D</color>
+    <color name="person_back_main">#23252D</color>
+    <color name="personColor">#FFFFFF</color>
+    <color name="headerBack">#48BEBEBE</color>
+    <color name="searchBack">#48BEBEBE</color>
+
+
+    <color name="ad_native_content_text">#FFFFFF</color>
+    <color name="ad_ad_text_color">#FFFFFF</color>
+    <color name="ad_native_background">#191C23</color>
+</resources>

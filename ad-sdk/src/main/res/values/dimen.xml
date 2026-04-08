@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="banner_ad_height">75dp</dimen>
+    <dimen name="adaptive_banner_ad_height">320dp</dimen>
+    <dimen name="native_ad_height">@dimen/_251sdp</dimen>
+    <dimen name="medium_native_ad_height">@dimen/_109sdp</dimen>
+    <dimen name="small_native_ad_height_language">130dp</dimen>
+    <dimen name="small_native_ad_height">@dimen/_55sdp</dimen>
+    <dimen name="moderate_native_ad_height">255dp</dimen>
+
+</resources>

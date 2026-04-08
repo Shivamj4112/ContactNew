@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#15A831</color>
+
+    <color name="primaryText">#27292F</color>
+    <color name="sub_sec_color">#A3A5AC</color>
+    <color name="mainBackground">#FFFFFF</color>
+    <color name="unselectedColor">#BEBEBE</color>
+    <color name="settingSubColor">#8A8B8E</color>
+    <color name="container_back">#EFEFEF</color>
+    <color name="dialogBg">#FFFFFF</color>
+    <color name="simple_back">#F5F5F5</color>
+    <color name="person_back">#32EDEDED</color>
+    <color name="person_back_main">#EDEDED</color>
+    <color name="transparent">#00FFFFFF</color>
+    <color name="personColor">#27292F</color>
+    <color name="red">#FF3A3A</color>
+    <color name="headerBack">#D9D9D9</color>
+    <color name="searchBack">#48BEBEBE</color>
+    <color name="popup_bg">#FFFFFF</color>
+    <color name="numberLabelColor">#9C9EA7</color>
+    <color name="historySec">#9B9EA7</color>
+    <color name="divider">#4D4C4C4C</color>
+    <color name="divider_add_contact">#000000</color>
+    <color name="sub_bg_color">#D9D9D9</color>
+    <color name="call_end_back">#F0F0F0</color>
+    <color name="default_call_color">#FFFFFF</color>
+    <color name="divider_color_2">#DDDDDD</color>
+    <color name="blue_color">#2989FF</color>
+
+
+    <color name="ad_native_content_text">#27292F</color>
+    <color name="ad_ad_text_color">#27292F</color>
+    <color name="ad_native_background">#FFFFFF</color>
+</resources>

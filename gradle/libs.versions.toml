@@ -1,0 +1,62 @@
+[versions]
+agp = "8.10.0"
+kotlin = "2.0.21"
+coreKtx = "1.12.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+constraintlayout = "2.2.1"
+hiltVer = "2.48"
+gsonVer = "2.10.1"
+roomVer = "2.6.1"
+lifecycleVer = "2.2.0"
+activityVer = "1.9.1"
+fragmentVer = "1.8.2"
+sspSdpVer = "1.1.0"
+libPhoneNunerVer = "8.13.26"
+eventBusVer = "3.3.1"
+dexterVer = "6.2.3"
+glideVer = "4.16.0"
+swipeBtnVer = "1.0.3"
+scrollerVer = "4.6.4"
+firebaseVer = "33.0.0"
+googleServiceVer = "4.3.14"
+crashlyticsVer = "2.9.2"
+prefVer = "1.4.2"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gsonVer" }
+dagger-hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hiltVer" }
+hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hiltVer" }
+room = { group = "androidx.room", name = "room-ktx", version.ref = "roomVer" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "roomVer" }
+activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityVer" }
+fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragmentVer" }
+ssp = { group = "com.intuit.ssp", name = "ssp-android", version.ref = "sspSdpVer" }
+sdp= { group = "com.intuit.sdp", name = "sdp-android", version.ref = "sspSdpVer" }
+lifecycle-extension = { group = "androidx.lifecycle", name = "lifecycle-extensions", version.ref = "lifecycleVer" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activityVer" }
+libPhonenumber = { group = "io.michaelrocks", name = "libphonenumber-android", version.ref = "libPhoneNunerVer" }
+eventbus = { group = "org.greenrobot", name = "eventbus", version.ref = "eventBusVer" }
+dexter = { group = "com.karumi", name = "dexter", version.ref = "dexterVer" }
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glideVer" }
+swipe-button = { group = "com.github.mhdmoh", name = "swipe-button", version.ref = "swipeBtnVer" }
+consecutive-scroller = { group = "com.github.donkingliang", name = "ConsecutiveScroller", version.ref = "scrollerVer" }
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseVer" }
+analytics = { group = "com.google.firebase", name = "firebase-analytics" }
+crashlytics = { group = "com.google.firebase", name = "firebase-crashlytics" }
+messaging = { group = "com.google.firebase", name = "firebase-messaging" }
+firebase-config = { group = "com.google.firebase", name = "firebase-config" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+dagger-hilt = { id = "com.google.dagger.hilt.android", version.ref = "hiltVer" }
+kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
+google-service = { id = "com.google.gms.google-services", version.ref = "googleServiceVer" }
+firebase-crashlytics = { id = "com.google.firebase.crashlytics", version.ref = "crashlyticsVer" }
+firebase-perf = { id = "com.google.firebase.firebase-perf", version.ref = "prefVer" }
+

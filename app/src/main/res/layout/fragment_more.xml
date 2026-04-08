@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:id="@+id/relContact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="13dp"
+                android:paddingVertical="13dp">
+
+                <ImageView
+                    android:id="@+id/imgContact"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:padding="3dp"
+                    android:src="@drawable/ic_person_empty" />
+
+                <TextView
+                    android:id="@+id/textEditContact"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="13dp"
+                    android:layout_toEndOf="@+id/imgContact"
+                    android:ellipsize="marquee"
+                    android:fontFamily="@font/albert_sans_regular"
+                    android:includeFontPadding="false"
+                    android:marqueeRepeatLimit="marquee_forever"
+                    android:singleLine="true"
+                    android:text="@string/call_end_contact"
+                    android:textColor="@color/primaryText"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <View
+                android:id="@+id/viewDeviderOne"
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_below="@+id/relContact"
+                android:layout_marginHorizontal="13dp"
+                android:background="@color/divider" />
+
+            <RelativeLayout
+                android:id="@+id/relCalendar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/viewDeviderOne"
+                android:paddingHorizontal="13dp"
+                android:paddingVertical="13dp">
+
+                <ImageView
+                    android:id="@+id/imgCalendar"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:padding="3dp"
+                    android:src="@drawable/ic_cal"
+                    app:tint="@color/sub_sec_color" />
+
+                <TextView
+                    android:id="@+id/textEditMessages"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="13dp"
+                    android:layout_toEndOf="@+id/imgCalendar"
+                    android:ellipsize="marquee"
+                    android:fontFamily="@font/albert_sans_regular"
+                    android:includeFontPadding="false"
+                    android:marqueeRepeatLimit="marquee_forever"
+                    android:singleLine="true"
+                    android:text="@string/call_end_calendar"
+                    android:textColor="@color/primaryText"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <View
+                android:id="@+id/viewDeviderTwo"
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_below="@+id/relCalendar"
+                android:layout_marginHorizontal="13dp"
+                android:background="@color/divider" />
+
+            <RelativeLayout
+                android:id="@+id/relMail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/viewDeviderTwo"
+                android:paddingHorizontal="13dp"
+                android:paddingVertical="13dp">
+
+                <ImageView
+                    android:id="@+id/imgMail"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:padding="3dp"
+                    android:src="@drawable/ic_mail1"
+                    app:tint="@color/sub_sec_color" />
+
+                <TextView
+                    android:id="@+id/textMail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="13dp"
+                    android:layout_toEndOf="@+id/imgMail"
+                    android:ellipsize="marquee"
+                    android:fontFamily="@font/albert_sans_regular"
+                    android:includeFontPadding="false"
+                    android:marqueeRepeatLimit="marquee_forever"
+                    android:singleLine="true"
+                    android:text="@string/call_end_mail"
+                    android:textColor="@color/primaryText"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+
+            <View
+                android:id="@+id/viewDeviderThree"
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_below="@+id/relMail"
+                android:layout_marginHorizontal="13dp"
+                android:background="@color/divider" />
+
+            <RelativeLayout
+                android:id="@+id/relMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/relMail"
+                android:paddingHorizontal="13dp"
+                android:paddingVertical="13dp">
+
+                <ImageView
+                    android:id="@+id/imgMessage"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:padding="3dp"
+                    android:src="@drawable/call_end_tab_2_unselect" />
+
+                <TextView
+                    android:id="@+id/textMessage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginHorizontal="13dp"
+                    android:layout_toEndOf="@+id/imgMessage"
+                    android:ellipsize="marquee"
+                    android:fontFamily="@font/albert_sans_regular"
+                    android:includeFontPadding="false"
+                    android:marqueeRepeatLimit="marquee_forever"
+                    android:singleLine="true"
+                    android:text="@string/message"
+                    android:textColor="@color/primaryText"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

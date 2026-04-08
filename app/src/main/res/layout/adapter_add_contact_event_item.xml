@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="@dimen/_5sdp">
+
+    <TextView
+        android:id="@+id/eventLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/albert_sans_medium"
+        android:includeFontPadding="false"
+        android:textColor="@color/green"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Birthday" />
+
+    <ImageView
+        android:id="@+id/eventSpinner"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:paddingHorizontal="@dimen/_5sdp"
+        android:src="@drawable/selector_add_arrow_contact"
+        app:layout_constraintBottom_toBottomOf="@+id/eventLabel"
+        app:layout_constraintStart_toEndOf="@+id/eventLabel"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/dateView"
+        android:layout_width="@dimen/_200sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/bg_contact_round"
+        android:backgroundTint="@color/sub_sec_color"
+        android:elevation="0dp"
+        app:cardCornerRadius="@dimen/_15sdp"
+        app:cardElevation="0dp"
+        app:layout_constraintEnd_toStartOf="@+id/removeNumber"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/eventLabel">
+
+        <TextView
+            android:id="@+id/eventDate"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:fontFamily="@font/albert_sans_medium"
+            android:gravity="center"
+            android:hint="@string/date"
+            android:textAllCaps="false"
+            android:textColor="@color/simple_back"
+            android:textColorHint="@color/simple_back"
+            android:textSize="@dimen/_12sdp" />
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/removeNumber"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="@dimen/_20sdp"
+        android:src="@drawable/ic_remove"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/viewLine"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_1sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@color/divider_add_contact"
+        app:layout_constraintTop_toBottomOf="@+id/dateView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

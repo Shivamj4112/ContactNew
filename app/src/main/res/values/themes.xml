@@ -1,0 +1,54 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ContactNew" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/mainBackground</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
+    </style>
+
+    <style name="Theme.ContactNew" parent="Base.Theme.ContactNew" />
+
+    <style name="Theme.Contact" parent="Base.Theme.ContactNew" />
+
+    <style name="BottomSheetDialog" parent="ThemeOverlay.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetModal</item>
+    </style>
+
+    <style name="BottomSheetModal" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <style name="CustomDatePickerDialogTheme" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:datePickerStyle">@android:style/Widget.Material.CalendarView</item>
+        <item name="colorAccent">@color/green</item>
+        <item name="android:datePickerMode">calendar</item>
+        <item name="android:headerBackground">@color/mainBackground</item>
+        <item name="android:textColor">@color/primaryText</item>
+        <item name="android:textColorPrimary">@color/primaryText</item>
+        <item name="android:weekNumberColor">@color/primaryText</item>
+        <item name="android:calendarTextColor">@color/primaryText</item>
+        <item name="android:textColorSecondary">@color/primaryText</item>
+        <item name="android:textColorPrimaryInverse">@color/mainBackground</item>
+        <item name="android:colorControlActivated">@color/green</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:buttonBarButtonStyle">@style/actionButtonStyle</item>
+        <item name="android:background">@color/mainBackground</item>
+    </style>
+
+    <style name="actionButtonStyle" parent="@android:style/Widget.Button">
+        <item name="android:textColor">@color/green</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.Transparent" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:screenOrientation">portrait</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:forceDarkAllowed" tools:ignore="NewApi">false</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+</resources>

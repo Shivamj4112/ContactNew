@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166265112848",
+    "project_id": "contact-ff3fa",
+    "storage_bucket": "contact-ff3fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166265112848:android:ad49ad39532b5cefb87d95",
+        "android_client_info": {
+          "package_name": "com.contacts.book.phonedialer.calllog.phonecall.contactsdialer.dialpad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGCcrKvRG8sP9Udb3aUag6fsDqmzzFuVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
